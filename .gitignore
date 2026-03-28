@@ -1,0 +1,4 @@
+/node_modules
+geo-attendance-backend/.env
+.env
+node_modules/
